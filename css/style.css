@@ -1,0 +1,611 @@
+/* ===============================
+   GOOGLE FONT VARIABLES
+================================= */
+
+:root{
+    --bg:#050816;
+    --bg2:#0b1120;
+    --card:rgba(255,255,255,.05);
+    --primary:#00e5ff;
+    --secondary:#2563eb;
+    --text:#f8fafc;
+    --gray:#94a3b8;
+    --success:#22c55e;
+    --danger:#ef4444;
+    --border:rgba(255,255,255,.08);
+    --shadow:0 0 25px rgba(0,229,255,.15);
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+
+    background:var(--bg);
+
+    color:var(--text);
+
+    font-family:"Poppins",sans-serif;
+
+    overflow-x:hidden;
+
+}
+
+/* ===============================
+   GLOBAL
+================================= */
+
+section{
+
+    width:100%;
+
+    padding:100px 10%;
+
+}
+
+h1,h2,h3{
+
+    font-family:"Orbitron",sans-serif;
+
+}
+
+a{
+
+    text-decoration:none;
+
+    color:inherit;
+
+}
+
+img{
+
+    width:100%;
+
+    display:block;
+
+}
+
+/* ===============================
+   HERO
+================================= */
+
+.hero{
+
+    position:relative;
+
+    min-height:100vh;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    text-align:center;
+
+    overflow:hidden;
+
+    background:
+    radial-gradient(circle at top,#10224d,transparent 60%),
+    var(--bg);
+
+}
+
+#particles-js{
+
+    position:absolute;
+
+    inset:0;
+
+}
+
+.hero-content{
+
+    position:relative;
+
+    z-index:5;
+
+    max-width:850px;
+
+}
+
+.hero h1{
+
+    font-size:64px;
+
+    color:var(--primary);
+
+    line-height:1.2;
+
+    margin-bottom:20px;
+
+}
+
+.hero p{
+
+    color:var(--gray);
+
+    font-size:20px;
+
+    line-height:1.8;
+
+    margin-bottom:40px;
+
+}
+
+.hero-buttons{
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:20px;
+
+    flex-wrap:wrap;
+
+}
+
+/* ===============================
+BUTTONS
+================================= */
+
+.btn{
+
+    display:inline-block;
+
+    padding:15px 40px;
+
+    border-radius:40px;
+
+    transition:.35s;
+
+    font-weight:600;
+
+}
+
+.primary{
+
+    background:var(--primary);
+
+    color:#000;
+
+}
+
+.primary:hover{
+
+    box-shadow:0 0 30px var(--primary);
+
+    transform:translateY(-5px);
+
+}
+
+.secondary{
+
+    border:2px solid var(--primary);
+
+    color:var(--primary);
+
+}
+
+.secondary:hover{
+
+    background:var(--primary);
+
+    color:#000;
+
+}
+
+/* ===============================
+STATS
+================================= */
+
+.stats{
+
+    display:grid;
+
+    grid-template-columns:repeat(4,1fr);
+
+    gap:30px;
+
+    background:var(--bg2);
+
+}
+
+.stat-card{
+
+    background:var(--card);
+
+    padding:35px;
+
+    text-align:center;
+
+    border-radius:15px;
+
+    border:1px solid var(--border);
+
+    transition:.4s;
+
+    backdrop-filter:blur(12px);
+
+}
+
+.stat-card:hover{
+
+    transform:translateY(-8px);
+
+    box-shadow:var(--shadow);
+
+}
+
+.stat-card h2{
+
+    color:var(--primary);
+
+    font-size:42px;
+
+    margin-bottom:10px;
+
+}
+
+.stat-card p{
+
+    color:var(--gray);
+
+}
+
+/* ===============================
+SERVICES
+================================= */
+
+.services{
+
+    text-align:center;
+
+}
+
+.services h2{
+
+    font-size:42px;
+
+    margin-bottom:60px;
+
+}
+
+.service-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+
+    gap:30px;
+
+}
+
+.service-card{
+
+    background:var(--card);
+
+    border:1px solid var(--border);
+
+    border-radius:20px;
+
+    padding:40px 30px;
+
+    transition:.35s;
+
+    backdrop-filter:blur(10px);
+
+}
+
+.service-card:hover{
+
+    transform:translateY(-8px);
+
+    box-shadow:var(--shadow);
+
+}
+
+.service-card i{
+
+    font-size:55px;
+
+    color:var(--primary);
+
+    margin-bottom:20px;
+
+}
+
+.service-card h3{
+
+    margin-bottom:15px;
+
+}
+
+.service-card p{
+
+    color:var(--gray);
+
+}
+
+/* ===============================
+WHY US
+================================= */
+
+.why-us{
+
+    background:var(--bg2);
+
+    text-align:center;
+
+}
+
+.why-us h2{
+
+    margin-bottom:50px;
+
+    font-size:40px;
+
+}
+
+.why-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+
+    gap:25px;
+
+}
+
+.why-grid div{
+
+    background:var(--card);
+
+    padding:30px;
+
+    border-radius:15px;
+
+    border:1px solid var(--border);
+
+    transition:.3s;
+
+}
+
+.why-grid div:hover{
+
+    box-shadow:var(--shadow);
+
+    transform:scale(1.03);
+
+}
+
+/* ===============================
+CTA
+================================= */
+
+.cta{
+
+    text-align:center;
+
+}
+
+.cta h2{
+
+    font-size:45px;
+
+    margin-bottom:20px;
+
+}
+
+.cta p{
+
+    color:var(--gray);
+
+    margin-bottom:40px;
+
+}
+
+/* ===============================
+FOOTER
+================================= */
+
+footer{
+
+    background:#02040b;
+
+    text-align:center;
+
+    padding:60px 20px;
+
+}
+
+.footer-content h2{
+
+    color:var(--primary);
+
+    margin-bottom:15px;
+
+}
+
+.footer-content p{
+
+    color:var(--gray);
+
+}
+
+.social{
+
+    margin:30px 0;
+
+}
+
+.social a{
+
+    width:45px;
+
+    height:45px;
+
+    display:inline-flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    border-radius:50%;
+
+    border:1px solid var(--primary);
+
+    margin:0 8px;
+
+    transition:.35s;
+
+}
+
+.social a:hover{
+
+    background:var(--primary);
+
+    color:#000;
+
+    box-shadow:0 0 20px var(--primary);
+
+}
+
+.copyright{
+
+    color:var(--gray);
+
+    margin-top:25px;
+
+    font-size:14px;
+
+}
+
+/* ===============================
+SCROLLBAR
+================================= */
+
+::-webkit-scrollbar{
+
+    width:10px;
+
+}
+
+::-webkit-scrollbar-track{
+
+    background:#030712;
+
+}
+
+::-webkit-scrollbar-thumb{
+
+    background:var(--primary);
+
+    border-radius:10px;
+
+}
+
+/* ===============================
+SELECTION
+================================= */
+
+::selection{
+
+    background:var(--primary);
+
+    color:#000;
+
+}
+
+/* ===========================
+   CYBER TOOLS
+=========================== */
+
+.tool-card{
+
+    text-align:center;
+
+}
+
+.tool-input{
+
+    width:100%;
+
+    padding:15px;
+
+    margin:25px 0;
+
+    background:#08111f;
+
+    border:2px solid #1f2937;
+
+    color:white;
+
+    border-radius:10px;
+
+    outline:none;
+
+    transition:.3s;
+
+    font-size:16px;
+
+}
+
+.tool-input:focus{
+
+    border-color:var(--primary);
+
+    box-shadow:0 0 15px rgba(0,229,255,.4);
+
+}
+
+.strength-bar{
+
+    width:100%;
+
+    height:10px;
+
+    background:#1f2937;
+
+    border-radius:30px;
+
+    overflow:hidden;
+
+    margin-bottom:18px;
+
+}
+
+#strengthFill{
+
+    width:0;
+
+    height:100%;
+
+    background:red;
+
+    transition:.4s;
+
+}
+
+#strengthResult{
+
+    margin-top:10px;
+
+    color:var(--primary);
+
+    min-height:25px;
+
+}
+
+.tool-card button{
+
+    width:100%;
+
+}

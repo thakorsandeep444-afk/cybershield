@@ -1,0 +1,304 @@
+/* ==========================================
+   FADE IN ANIMATION
+========================================== */
+
+.fade-up{
+    opacity:0;
+    transform:translateY(50px);
+    transition:all .8s ease;
+}
+
+.fade-up.show{
+    opacity:1;
+    transform:translateY(0);
+}
+
+/* ==========================================
+   HERO TITLE GLOW
+========================================== */
+
+.hero h1{
+
+    animation:heroGlow 3s ease-in-out infinite;
+
+}
+
+@keyframes heroGlow{
+
+    0%{
+        text-shadow:0 0 8px rgba(0,229,255,.2);
+    }
+
+    50%{
+        text-shadow:
+        0 0 15px rgba(0,229,255,.6),
+        0 0 35px rgba(0,229,255,.3);
+    }
+
+    100%{
+        text-shadow:0 0 8px rgba(0,229,255,.2);
+    }
+
+}
+
+/* ==========================================
+   FLOATING ANIMATION
+========================================== */
+
+
+
+/* ==========================================
+   BUTTON PULSE
+========================================== */
+
+.primary{
+
+    animation:pulse 2.8s infinite;
+
+}
+
+@keyframes pulse{
+
+    0%{
+        box-shadow:0 0 0 0 rgba(0,229,255,.55);
+    }
+
+    70%{
+        box-shadow:0 0 0 18px rgba(0,229,255,0);
+    }
+
+    100%{
+        box-shadow:0 0 0 0 rgba(0,229,255,0);
+    }
+
+}
+
+/* ==========================================
+   SERVICE CARD HOVER
+========================================== */
+
+.service-card{
+
+    transition:
+        transform .35s,
+        box-shadow .35s,
+        border-color .35s;
+
+}
+
+.service-card:hover{
+
+    border-color:var(--primary);
+
+    transform:translateY(-10px);
+
+}
+
+/* ==========================================
+   ICON ROTATION
+========================================== */
+
+.service-card i{
+
+    transition:.4s;
+
+}
+
+.service-card:hover i{
+
+    transform:rotate(8deg) scale(1.15);
+
+}
+
+/* ==========================================
+   STAT CARD EFFECT
+========================================== */
+
+.stat-card{
+
+    position:relative;
+
+    overflow:hidden;
+
+}
+
+.stat-card::before{
+
+    content:"";
+
+    position:absolute;
+
+    top:-120%;
+
+    left:-40%;
+
+    width:70%;
+
+    height:300%;
+
+    background:rgba(255,255,255,.08);
+
+    transform:rotate(30deg);
+
+    transition:.8s;
+
+}
+
+.stat-card:hover::before{
+
+    left:140%;
+
+}
+
+/* ==========================================
+   WHY CARD EFFECT
+========================================== */
+
+.why-grid div{
+
+    transition:
+        transform .35s,
+        box-shadow .35s,
+        background .35s;
+
+}
+
+.why-grid div:hover{
+
+    background:rgba(0,229,255,.08);
+
+}
+
+/* ==========================================
+   SOCIAL ICON SPIN
+========================================== */
+
+.social a i{
+
+    transition:.35s;
+
+}
+
+.social a:hover i{
+
+    transform:rotate(360deg);
+
+}
+
+/* ==========================================
+   BUTTON CLICK
+========================================== */
+
+.btn:active{
+
+    transform:scale(.96);
+
+}
+
+/* ==========================================
+   PAGE FADE
+========================================== */
+
+body{
+
+    animation:pageLoad .7s ease;
+
+}
+
+@keyframes pageLoad{
+
+    from{
+
+        opacity:0;
+
+    }
+
+    to{
+
+        opacity:1;
+
+    }
+
+}
+
+/* ==========================================
+   SCROLL INDICATOR
+========================================== */
+
+.scroll-line{
+
+    position:fixed;
+
+    top:0;
+
+    left:0;
+
+    height:3px;
+
+    width:0;
+
+    background:var(--primary);
+
+    z-index:9999;
+
+    box-shadow:0 0 12px var(--primary);
+
+}
+
+/* ==========================================
+   SHIMMER EFFECT
+========================================== */
+
+.shimmer{
+
+    position:relative;
+
+    overflow:hidden;
+
+}
+
+.shimmer::after{
+
+    content:"";
+
+    position:absolute;
+
+    top:0;
+
+    left:-120%;
+
+    width:60%;
+
+    height:100%;
+
+    background:linear-gradient(
+        90deg,
+        transparent,
+        rgba(255,255,255,.25),
+        transparent
+    );
+
+    transform:skewX(-20deg);
+
+}
+
+.shimmer:hover::after{
+
+    animation:shimmerMove .9s;
+
+}
+
+@keyframes shimmerMove{
+
+    to{
+
+        left:150%;
+
+    }
+
+}
+
+/* ==========================================
+   REDUCED MOTION SUPPORT
+========================================== */
+

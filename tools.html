@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Cyber Tools | CyberShield</title>
+
+    <link rel="icon" href="favicon.ico">
+
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/navbar.css">
+    <link rel="stylesheet" href="css/footer.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="css/animations.css">
+
+</head>
+
+<body>
+
+<header>
+
+<nav class="navbar">
+
+<div class="logo">
+<i class="fa-solid fa-shield-halved"></i>
+CyberShield
+</div>
+
+<ul class="nav-links">
+
+<li><a href="index.html">Home</a></li>
+
+<li><a href="about.html">About</a></li>
+
+<li><a href="services.html">Services</a></li>
+
+<li><a href="tools.html" class="active">Tools</a></li>
+
+<li><a href="blog.html">Blog</a></li>
+
+<li><a href="contact.html">Contact</a></li>
+
+</ul>
+
+<div class="menu-btn">
+<i class="fas fa-bars"></i>
+</div>
+
+</nav>
+
+</header>
+
+<!-- HERO -->
+
+<section class="hero">
+
+<div id="particles-js"></div>
+
+<div class="hero-content">
+
+<h1>Cybersecurity Tools</h1>
+
+<p>
+
+Learn about the most popular tools used by cybersecurity
+professionals for network analysis, penetration testing,
+digital forensics, and vulnerability assessment.
+
+</p>
+
+</div>
+
+</section>
+
+<!-- TOOLS -->
+
+<section class="services">
+
+    <h2>Interactive Cyber Security Tools</h2>
+
+    <p style="color:var(--gray);margin-bottom:50px;">
+        Try our free security tools to create stronger passwords and check their security level.
+    </p>
+
+    <div class="service-grid">
+
+        <!-- Password Strength Checker -->
+
+        <div class="service-card tool-card">
+
+            <i class="fa-solid fa-shield-halved"></i>
+
+            <h3>Password Strength Checker</h3>
+
+            <p>
+                Enter a password to instantly analyze its strength.
+            </p>
+
+            <input
+                type="password"
+                id="passwordInput"
+                class="tool-input"
+                placeholder="Enter password..."
+                onkeyup="checkPassword()"
+            >
+
+            <div class="strength-bar">
+
+                <div id="strengthFill"></div>
+
+            </div>
+
+            <h4 id="strengthResult">Waiting for password...</h4>
+
+        </div>
+
+        <!-- Password Generator -->
+
+        <div class="service-card tool-card">
+
+            <i class="fa-solid fa-key"></i>
+
+            <h3>Password Generator</h3>
+
+            <p>
+                Generate a secure random password with one click.
+            </p>
+
+            <input
+                type="text"
+                id="generatedPassword"
+                class="tool-input"
+                readonly
+                placeholder="Generated password"
+            >
+
+            <button class="btn primary" onclick="generatePassword()">
+
+                Generate Password
+
+            </button>
+
+            <button
+                class="btn secondary"
+                style="margin-top:15px;"
+                onclick="copyPassword()">
+
+                Copy Password
+
+            </button>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- INFORMATION -->
+
+<section class="why-us">
+
+<h2>Why These Tools Matter</h2>
+
+<div class="why-grid">
+
+<div>
+✔ Detect Vulnerabilities
+</div>
+
+<div>
+✔ Monitor Network Traffic
+</div>
+
+<div>
+✔ Improve Security
+</div>
+
+<div>
+✔ Test Web Applications
+</div>
+
+<div>
+✔ Perform Ethical Hacking
+</div>
+
+<div>
+✔ Strengthen Cyber Defense
+</div>
+
+</div>
+
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+
+<div class="footer-content">
+
+<h2>CyberShield</h2>
+
+<p>
+
+Building awareness and strengthening cybersecurity
+through education and practical solutions.
+
+</p>
+
+<div class="social">
+
+<a href="#"><i class="fab fa-facebook"></i></a>
+
+<a href="#"><i class="fab fa-x-twitter"></i></a>
+
+<a href="#"><i class="fab fa-linkedin"></i></a>
+
+<a href="#"><i class="fab fa-github"></i></a>
+
+</div>
+
+</div>
+
+<p class="copyright">
+
+© 2026 CyberShield. All Rights Reserved.
+
+</p>
+
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/particles.js@2.0.0/particles.min.js"></script>
+
+<script src="js/navbar.js"></script>
+<script src="js/main.js"></script>
+<script src="js/particles.js"></script>
+<script src="js/animations.js"></script>
+<script src="js/tools.js"></script>
+
+</body>
+
+</html>
