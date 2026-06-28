@@ -312,7 +312,7 @@ SERVICES
 
 }
 
-.service-card i{
+.service-card > i{
 
     font-size:55px;
 
@@ -605,6 +605,94 @@ SELECTION
 }
 
 .tool-card button{
+
+    width:100%;
+
+}
+
+/* ==========================================
+   CONTACT PAGE
+========================================== */
+
+.contact-info{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:28px;
+
+    margin-top:30px;
+
+}
+
+.contact-item{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:18px;
+
+}
+
+.contact-item i{
+
+    width:52px;
+
+    height:52px;
+
+    min-width:52px;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    border-radius:50%;
+
+    background:rgba(0,229,255,.1);
+
+    color:var(--primary);
+
+    font-size:22px;
+
+}
+
+.contact-item span{
+
+    color:#D1D5DB;
+
+    font-size:17px;
+
+}
+
+.contact-item small{
+
+    display:block;
+
+    color:#94A3B8;
+
+    margin-top:6px;
+
+    font-size:15px;
+
+}
+
+/* ==========================================
+   CONTACT SOCIAL
+========================================== */
+
+.contact-social{
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    margin-top:35px;
 
     width:100%;
 

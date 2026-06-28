@@ -256,3 +256,118 @@ header.scrolled{
     text-shadow:0 0 10px rgba(0,229,255,.8);
 
 }
+
+/* ==========================
+   NAVBAR ACTIONS
+========================== */
+
+.navbar{
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:space-between;
+
+    gap:40px;
+
+}
+
+.logo{
+
+    flex:0 0 auto;
+
+}
+
+.nav-links{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:28px;
+
+    list-style:none;
+
+    margin:0 auto;
+
+}
+
+.nav-actions{
+
+    flex:0 0 auto;
+
+}
+
+.register-btn{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:8px;
+
+    padding:12px 24px;
+
+    border-radius:40px;
+
+    background:#00E5FF;
+
+    color:#07111d;
+
+    font-weight:600;
+
+    text-decoration:none;
+
+    transition:.35s;
+
+}
+
+.register-btn:hover{
+
+    transform:translateY(-3px);
+
+    box-shadow:0 0 25px rgba(0,229,255,.55);
+
+}
+
+.account-menu{
+    position: relative;
+}
+
+.dropdown{
+    position: absolute;
+    top: 60px;
+    right: 0;
+    min-width: 200px;
+    background: #101828;
+    border: 1px solid rgba(0,229,255,.25);
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 15px 40px rgba(0,0,0,.35);
+
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(10px);
+    transition: .3s;
+
+    z-index: 9999;
+}
+
+.dropdown.show{
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+}
+
+.dropdown a{
+    display: block;
+    padding: 14px 18px;
+    color: white;
+    text-decoration: none;
+}
+
+.dropdown a:hover{
+    background: #00E5FF;
+    color: #07111d;
+}

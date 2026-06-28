@@ -34,34 +34,63 @@
 
         <nav class="navbar">
 
-            <div class="logo">
-                <i class="fa-solid fa-shield-halved"></i>
-                CyberShield
-            </div>
+    <div class="logo">
+        <i class="fa-solid fa-shield-halved"></i>
+        CyberShield
+    </div>
 
-            <ul class="nav-links">
+    <ul class="nav-links">
 
-                <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="tools.html">Tools</a></li>
+        <li><a href="blog.html">Blog</a></li>
+        <li><a href="contact.html">Contact</a></li>
 
-                <li><a href="about.html">About</a></li>
+    </ul>
 
-                <li><a href="services.html">Services</a></li>
+    <div class="nav-actions">
 
-                <li><a href="tools.html">Tools</a></li>
+    <div class="account-menu">
 
-                <li><a href="blog.html">Blog</a></li>
+        <a href="register.html" class="register-btn" id="accountBtn">
 
-                <li><a href="contact.html">Contact</a></li>
+            <i class="fa-solid fa-user-plus"></i>
 
-            </ul>
+            Create Account
 
-            <div class="menu-btn">
+        </a>
 
-                <i class="fas fa-bars"></i>
+        <div class="dropdown" id="dropdown">
 
-            </div>
+            <a href="index.html">
 
-        </nav>
+                <i class="fa-solid fa-house"></i>
+
+                Home
+
+            </a>
+
+            <a href="#" id="logoutBtn">
+
+                <i class="fa-solid fa-right-from-bracket"></i>
+
+                Logout
+
+            </a>
+
+        </div>
+
+    </div>
+
+</div>
+
+    <div class="menu-btn">
+        <i class="fas fa-bars"></i>
+    </div>
+
+</nav>
 
     </header>
 
@@ -373,6 +402,77 @@
 
     <script src="js/particles.js"></script>
     <script src="js/animations.js"></script>
+
+    <script>
+
+const user = JSON.parse(localStorage.getItem("cyberUser"));
+const loggedIn = localStorage.getItem("loggedIn");
+
+const btn = document.getElementById("accountBtn");
+const dropdown = document.getElementById("dropdown");
+const logoutBtn = document.getElementById("logoutBtn");
+
+if(user && loggedIn === "true"){
+
+    btn.innerHTML = '<i class="fa-solid fa-user"></i> ' + user.name;
+
+    btn.href = "javascript:void(0)";
+
+}else{
+
+    if(dropdown){
+        dropdown.remove();
+    }
+
+}
+
+if(btn && dropdown){
+
+    btn.addEventListener("click",function(e){
+
+        if(!(user && loggedIn==="true")) return;
+
+        e.preventDefault();
+
+        dropdown.classList.toggle("show");
+
+    });
+
+}
+
+document.addEventListener("click",function(e){
+
+    if(!e.target.closest(".account-menu")){
+
+        if(dropdown){
+
+            dropdown.classList.remove("show");
+
+        }
+
+    }
+
+});
+
+if(logoutBtn){
+
+    logoutBtn.addEventListener("click",function(e){
+
+        e.preventDefault();
+
+        localStorage.removeItem("loggedIn");
+
+        alert("Logged out successfully!");
+
+        window.location.href="index.html";
+
+    });
+
+}
+
+</script>
+
+    
 
 </body>
 
