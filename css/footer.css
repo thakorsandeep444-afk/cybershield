@@ -316,3 +316,21 @@ footer{
     }
 
 }
+
+/* ==========================================
+   Copyright & Develop
+========================================== */
+
+.developer{
+    margin-top:12px;
+    text-align:center;
+    color:#94A3B8;
+    font-size:14px;
+}
+
+.developer span{
+    color:var(--primary);
+    font-weight:700;
+    letter-spacing:1px;
+    text-shadow:0 0 10px rgba(0,229,255,.6);
+}
